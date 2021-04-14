@@ -1,5 +1,7 @@
 Welcome to the Information-Security wiki!
 
-In this Repository i will share my second brain regarding Information Technology e.g Windows , Linux , Bookmarks etc.
+In this Repository i will share my second brain knowledge regarding Information Security e.g Windows , Linux , Bookmark, Book Recommendations, Best Practice etc.
 
-If it is helpful for you i´m glad created useful documents to understand this massive knowledge of information technology. 
+The language is DE in general but i want to share it also in EN.
+
+If it is helpful for you i´m glad created and shared useful documents for everyons undestanding.
